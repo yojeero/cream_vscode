@@ -1,6 +1,6 @@
 <img src="img/cream.png" width="100%">
 
-`Cream` VSCode.   
+# `Cream` VSCode.   
 
 > [!NOTE]
 > 📝 VSCode - the light theme.
